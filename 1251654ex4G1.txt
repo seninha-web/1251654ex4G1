@@ -1,0 +1,12 @@
+import java.util.Scanner;
+
+public class Exercicio4G2 {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Introduz um valor: ")
+		int v = sc.nextInt();
+		System.out.println("Quadrado: " + (v*v));
+		System.out.println("Cubo : " + (v*v*v));
+		sc.close();
+	}
+}
